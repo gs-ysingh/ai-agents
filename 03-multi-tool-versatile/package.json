@@ -1,0 +1,27 @@
+{
+  "name": "ai-agents-multi-tool-versatile",
+  "version": "1.0.0",
+  "description": "Multi-tool versatile AI agent - Node.js TypeScript version",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "clean": "rm -rf dist",
+    "setup-db": "ts-node src/database.ts"
+  },
+  "keywords": ["ai", "agents", "openai", "typescript", "sqlite"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.67.1",
+    "dotenv": "^16.4.5",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "@types/sqlite3": "^3.1.11",
+    "typescript": "^5.6.2",
+    "ts-node": "^10.9.2"
+  }
+}

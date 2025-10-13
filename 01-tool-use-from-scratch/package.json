@@ -1,0 +1,25 @@
+{
+  "name": "ai-agents-tool-use",
+  "version": "1.0.0",
+  "description": "Tool use from scratch - Node.js TypeScript version",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "test": "ts-node src/test.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["ai", "agents", "openai", "typescript"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.67.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "typescript": "^5.6.2",
+    "ts-node": "^10.9.2"
+  }
+}
