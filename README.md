@@ -108,6 +108,32 @@ An advanced multi-agent system where specialized agents collaborate to perform c
 - Build specialized agents with distinct responsibilities
 - Create automated research workflows
 
+### 06-research-crew
+
+#### Research Crew - Advanced Multi-Agent Framework
+
+A TypeScript conversion of Python CrewAI that demonstrates building a comprehensive research crew system with specialized agents, YAML-based configuration, and advanced orchestration capabilities.
+
+#### Key Features
+
+- **Multi-agent research system** with specialized roles (Researcher & Reporting Analyst)
+- **Web search integration** using Brave Search API with mock fallback
+- **YAML configuration management** for agents and tasks
+- **Sequential task execution** with context passing between agents
+- **Training, testing, and replay capabilities** for iterative improvement
+- **Type-safe architecture** with comprehensive TypeScript interfaces
+- **OpenAI integration** with graceful error handling
+- **Mock functionality** for demonstration without API keys
+
+#### Learning Objectives
+
+- Convert Python AI frameworks to TypeScript/Node.js
+- Implement custom multi-agent orchestration systems
+- Build YAML-based configuration management
+- Create extensible tool architectures
+- Design type-safe AI agent frameworks
+- Implement advanced agent coordination patterns
+
 ## Prerequisites
 
 All projects require:
@@ -164,6 +190,7 @@ All projects follow similar patterns but with increasing complexity:
 3. Build complexity with `03-multi-tool-versatile` for multi-tool scenarios
 4. Learn architecture patterns with `04-using-classes`
 5. Master advanced concepts with `05-multi-agent` systems
+6. Build comprehensive frameworks with `06-research-crew` for production-ready solutions
 
 ## Key Concepts Covered
 
@@ -175,6 +202,10 @@ All projects follow similar patterns but with increasing complexity:
 - **Multi-Agent Coordination**: Orchestrating multiple specialized agents
 - **API Integration**: Working with external services and APIs
 - **Code Architecture**: Building maintainable and scalable agent systems
+- **YAML Configuration**: External configuration management for agents and tasks
+- **Framework Migration**: Converting Python AI frameworks to TypeScript
+- **Type Safety**: Implementing comprehensive TypeScript interfaces for AI systems
+- **Agent Orchestration**: Advanced patterns for coordinating multiple AI agents
 
 ## Technologies Used
 
@@ -183,6 +214,8 @@ All projects follow similar patterns but with increasing complexity:
 - **OpenAI API** - GPT models and function calling
 - **SQLite** - Lightweight database for data persistence
 - **Brave Search API** - Web search capabilities
+- **js-yaml** - YAML parsing and configuration management
+- **axios** - HTTP client for API requests
 - **dotenv** - Environment variable management
 
 ## Contributing
